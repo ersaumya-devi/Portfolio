@@ -1,0 +1,66 @@
+@import "tailwindcss";
+
+.typing {
+  font-size: 24px;
+  font-weight: bold;
+  white-space: nowrap;
+  overflow: hidden;
+  border-right: 3px solid black;
+  width: 0;
+  animation: typing 8s steps(30) infinite;
+}
+
+.typing span::before {
+  color: crimson;
+  content: "I am Frontend Developer";
+  animation: changeText 8s infinite;
+}
+
+@keyframes typing {
+  0% {
+    width: 0;
+  }
+
+  25% {
+    width: 27ch;
+  }
+
+  45% {
+    width: 27ch;
+  }
+
+  50% {
+    width: 0;
+  }
+
+  75% {
+    width: 26ch;
+  }
+
+  100% {
+    width: 26ch;
+  }
+}
+
+@keyframes changeText {
+  0%, 49% {
+    content: "I am Frontend Developer";
+  }
+
+  50%, 100% {
+    content: "I am Backend Developer";
+  }
+}
+
+@keyframes rotate {
+  from{
+    transform:rotate(0deg);
+  }
+  to{
+    transform:rotate(360deg);
+  }
+}
+
+.animate-spin-slow{
+  animation:rotate 15s linear infinite;
+}
