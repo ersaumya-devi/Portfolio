@@ -10,7 +10,7 @@ export default function Navbar() {
           <img
             src="/Imeges/saumyalogos.jpg"
             alt="Logo"
-            className="w-52 h-16 object-cover"
+            className="w-40 h-16 object-cover md:w-52"
           />
         </div>
 
@@ -50,7 +50,7 @@ export default function Navbar() {
         {/* Social Icons */}
         <div className="flex items-center gap-5 text-2xl">
           <a
-            href="https://linkedin.com/in/Saumya Devi"
+            href="https://www.linkedin.com/in/saumyadevi85/"
             target="_blank"
             rel="noreferrer"
           >
@@ -58,7 +58,7 @@ export default function Navbar() {
           </a>
 
           <a
-            href="https://github.com/your-erSaumya"
+            href="https://github.com/ersaumya-devi"
             target="_blank"
             rel="noreferrer"
           >
@@ -66,7 +66,7 @@ export default function Navbar() {
           </a>
 
           <a
-            href="https://wa.me/918931035635"
+            href="https://wa.me/+919999999999"
             target="_blank"
             rel="noreferrer"
           >

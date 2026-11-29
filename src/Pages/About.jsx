@@ -5,7 +5,7 @@ export default function About() {
         About Me
       </h1>
 
-      <div className="w-80 h-1 bg-pink-600 mx-auto mt-5 rounded"></div>
+      <div className="w-full max-w-80 h-1 bg-pink-600 mx-auto mt-5 rounded"></div>
 
       <div className="max-w-5xl mx-auto mt-10">
         <p className="text-lg leading-8 text-gray-300">
@@ -58,7 +58,7 @@ export default function About() {
           </div>
 
           <div className="bg-gray-900 p-4 rounded-lg text-center hover:bg-pink-600 transition">
-            ✔ Desciplin
+            ✔ Discipline
           </div>
 
           <div className="bg-gray-900 p-4 rounded-lg text-center hover:bg-pink-600 transition">

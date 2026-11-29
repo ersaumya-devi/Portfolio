@@ -20,11 +20,11 @@ export default function Services() {
   return (
     <section id="services" className="bg-black text-white py-16 px-6">
       {/* Heading */}
-      <h1 className="text-5xl font-bold text-center text-pink-600">
+      <h1 className="text-3xl md:text-5xl font-bold text-center text-pink-600">
         My Services
       </h1>
 
-      <div className="w-80 h-1 bg-pink-600 mx-auto mt-5 rounded"></div>
+      <div className="w-full max-w-80 h-1 bg-pink-600 mx-auto mt-5 rounded"></div>
 
       {/* Cards */}
       <div className="max-w-6xl mx-auto grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8 mt-14">

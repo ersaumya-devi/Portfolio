@@ -26,21 +26,21 @@ const skills = [
   { icon: <FaPhp className="text-indigo-600" />, name: "PHP" },
   { icon: <FaHtml5 className="text-orange-500" />, name: "HTML" },
   { icon: <FaCss3Alt className="text-blue-600" />, name: "CSS5" },
-  { icon: <SiTailwindcss className="text-blue-500" />, name: "Tailwindcss" },
+  { icon: <SiTailwindcss className="text-blue-500" />, name: "Tailwind CSS" },
   { icon: <FaDatabase className="text-white" />, name: "SQL" },
 
-  { icon: <SiC className="text-blue-600" />, name: "C Proramming" },
+  { icon: <SiC className="text-blue-600" />, name: "C Programming" },
   { icon: <FaGithub className="text-white" />, name: "GitHub" },
 ];
 
 export default function Skills() {
   return (
     <section id="skills" className="py-10 bg-black text-white">
-      <h1 className="text-5xl font-bold text-center text-pink-700">
+      <h1 className="text-3xl md:text-5xl font-bold text-center text-pink-700">
         My Skills
       </h1>
 
-      <div className="w-80 h-1 bg-pink-700 mx-auto mt-5 rounded"></div>
+      <div className="w-full max-w-80 h-1 bg-pink-700 mx-auto mt-5 rounded"></div>
 
       <div className="grid grid-cols-2 md:grid-cols-6 gap-8 mt-12 max-w-6xl mx-auto px-5">
         {skills.map((skill, index) => (

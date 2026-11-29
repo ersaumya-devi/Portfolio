@@ -18,7 +18,7 @@ export default function Hero() {
     <section id="home"
       className="min-h-screen flex flex-col md:flex-row items-center justify-center gap-10 md:gap-20 bg-black text-white px-6">
       <div className="text-center md:text-left bg-black">
-        <h1 className="text-5xl font-bold mb-4">
+        <h1 className="text-3xl md:text-5xl font-bold mb-4">
           Hey, I'm Saumya Devi
         </h1>
 
@@ -28,8 +28,8 @@ export default function Hero() {
 
         <p className="mt-4 text-gray-300 max-w-lg">
           Full Stack Developer specializing in React.js,
-          Node.js, MongoDB and Express.js. I build
-          responsive, modern and user-friendly web
+          Node.js, MongoDB, and Express.js. I build
+          responsive, modern, and user-friendly web
           applications with clean UI and efficient backend
           solutions.
         </p>
@@ -54,7 +54,7 @@ export default function Hero() {
 
 
      <div className="flex justify-center">
-          <div className="relative w-[400px] h-[400px]">
+          <div className="relative w-[250px] h-[250px] md:w-[400px] md:h-[400px]">
 
             {/* Rotating Circle */}
             <div className="absolute inset-0 animate-spin-slow">

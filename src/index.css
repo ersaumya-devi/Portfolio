@@ -12,7 +12,7 @@
 
 .typing span::before {
   color: crimson;
-  content: "I am Frontend Developer";
+  content: "I am a Frontend Developer";
   animation: changeText 8s infinite;
 }
 
@@ -44,11 +44,11 @@
 
 @keyframes changeText {
   0%, 49% {
-    content: "I am Frontend Developer";
+    content: "I am a Frontend Developer";
   }
 
   50%, 100% {
-    content: "I am Backend Developer";
+    content: "I am a Backend Developer";
   }
 }
 
