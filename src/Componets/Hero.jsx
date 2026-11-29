@@ -18,7 +18,7 @@ export default function Hero() {
     <section id="home"
       className="min-h-screen flex flex-col md:flex-row items-center justify-center gap-10 md:gap-20 bg-black text-white px-6">
       <div className="text-center md:text-left bg-black">
-        <h1 className="text-3xl md:text-5xl font-bold mb-4">
+        <h1 className="text-2xl sm:text-3xl md:text-5xl font-bold mb-4">
           Hey, I'm Saumya Devi
         </h1>
 
@@ -54,7 +54,7 @@ export default function Hero() {
 
 
      <div className="flex justify-center">
-          <div className="relative w-[250px] h-[250px] md:w-[400px] md:h-[400px]">
+          <div className="relative w-[85vw] max-w-[400px] aspect-square md:w-[400px] md:h-[400px]">
 
             {/* Rotating Circle */}
             <div className="absolute inset-0 animate-spin-slow">
@@ -73,7 +73,7 @@ export default function Hero() {
             </div>
 
             {/* Profile Image */}
-            <div className="absolute inset-14 rounded-full overflow-hidden border-4 border-cyan-400 shadow-[0_0_50px_#06b6d4]">
+            <div className="absolute inset-[14%] rounded-full overflow-hidden border-4 border-cyan-400 shadow-[0_0_50px_#06b6d4]">
               <img
                 src="../Imeges/mypic3.jpg"
                 alt="Profile"

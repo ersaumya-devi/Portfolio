@@ -24,9 +24,9 @@ export default function Projects() {
         Latest Projects
       </h1>
 
-      <div className="w-150 bg-pink-600 justify-center px-10 py-0.5 ml-75 mt-5 rounded"></div>
+      <div className="w-2/3 max-w-full bg-pink-600 mt-5 rounded"></div>
 
-      <div className="grid md:grid-cols-3 gap-8 max-w-6xl mx-auto mt-12">
+      <div className="grid grid-cols-1 md:grid-cols-3 gap-8 max-w-6xl mx-auto mt-12">
         {projects.map((item, i) => (
           <a
             key={i}
@@ -38,7 +38,7 @@ export default function Projects() {
             <img
               src={item.image}
               alt={`Project ${i + 1}`}
-              className="rounded-xl shadow-lg"
+              className="rounded-xl shadow-lg w-full h-auto"
             />
           </a>
         ))}

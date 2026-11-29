@@ -25,7 +25,7 @@ const skills = [
   { icon: <SiJavascript className="text-yellow-400" />, name: "JavaScript" },
   { icon: <FaPhp className="text-indigo-600" />, name: "PHP" },
   { icon: <FaHtml5 className="text-orange-500" />, name: "HTML" },
-  { icon: <FaCss3Alt className="text-blue-600" />, name: "CSS5" },
+  { icon: <FaCss3Alt className="text-blue-600" />, name: "CSS" },
   { icon: <SiTailwindcss className="text-blue-500" />, name: "Tailwind CSS" },
   { icon: <FaDatabase className="text-white" />, name: "SQL" },
 
@@ -40,7 +40,7 @@ export default function Skills() {
         My Skills
       </h1>
 
-      <div className="w-full max-w-80 h-1 bg-pink-700 mx-auto mt-5 rounded"></div>
+      <div className="w-80 max-w-full h-1 bg-pink-700 mx-auto mt-5 rounded"></div>
 
       <div className="grid grid-cols-2 md:grid-cols-6 gap-8 mt-12 max-w-6xl mx-auto px-5">
         {skills.map((skill, index) => (

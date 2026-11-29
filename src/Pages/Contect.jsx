@@ -10,7 +10,7 @@ export default function Contact() {
         Contact Me
       </h1>
 
-      <div className="w-full max-w-80 h-1 bg-pink-600 mx-auto mt-5 rounded"></div>
+      <div className="w-80 max-w-full h-1 bg-pink-600 mx-auto mt-5 rounded"></div>
 
       <div className="max-w-6xl mx-auto grid grid-cols-1 md:grid-cols-2 gap-12 mt-14">
         {/* Left Side */}

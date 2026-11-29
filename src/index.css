@@ -64,3 +64,10 @@
 .animate-spin-slow{
   animation:rotate 15s linear infinite;
 }
+
+@media (max-width: 767px) {
+  .typing {
+    font-size: 18px;
+    border-right-width: 2px;
+  }
+}

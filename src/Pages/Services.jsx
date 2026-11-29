@@ -24,7 +24,7 @@ export default function Services() {
         My Services
       </h1>
 
-      <div className="w-full max-w-80 h-1 bg-pink-600 mx-auto mt-5 rounded"></div>
+      <div className="w-80 max-w-full h-1 bg-pink-600 mx-auto mt-5 rounded"></div>
 
       {/* Cards */}
       <div className="max-w-6xl mx-auto grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8 mt-14">
@@ -37,7 +37,7 @@ export default function Services() {
               {item.id}
             </h2>
 
-            <h3 className="text-2xl font-semibold mb-4">
+            <h3 className="text-xl md:text-2xl font-semibold mb-4">
               {item.title}
             </h3>
 
